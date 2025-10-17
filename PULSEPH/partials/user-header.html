@@ -1,0 +1,352 @@
+<header class="user-header d-none d-md-block">
+    <div class="container-fluid">
+        <div class="row align-items-center py-3">
+            <div class="col-md-6">
+                <div class="d-flex align-items-center">
+                    <div class="header-logo">
+                        <h2 class="mb-0">LocalLoop PH</h2>
+                        <small class="text-muted">Resident Portal</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 text-end">
+                <button class="btn btn-outline-primary btn-sm me-2" id="quickResourceBtn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="me-1">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 16v-4"></path>
+                        <path d="M12 8h.01"></path>
+                    </svg>
+                    Quick Share
+                </button>
+                <div class="d-inline-block position-relative me-2">
+                    <button class="btn btn-light btn-sm position-relative" id="notificationDropdown" data-bs-toggle="dropdown">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                        </svg>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 9px;">
+                            3
+                        </span>
+                    </button>
+                    <!-- Notification Dropdown -->
+                    <ul class="dropdown-menu dropdown-menu-end notification-dropdown">
+                        <li class="dropdown-header">Notifications</li>
+                        <li><a class="dropdown-item" href="#"><small>New announcement posted</small><br><span class="text-muted" style="font-size: 11px;">2 mins ago</span></a></li>
+                        <li><a class="dropdown-item" href="#"><small>Resource request approved</small><br><span class="text-muted" style="font-size: 11px;">1 hour ago</span></a></li>
+                        <li><a class="dropdown-item" href="#"><small>Emergency alert nearby</small><br><span class="text-muted" style="font-size: 11px;">3 hours ago</span></a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item text-center text-primary" href="#notifications"><small>View All Notifications</small></a></li>
+                    </ul>
+                </div>
+                <div class="dropdown d-inline-block">
+                    <button class="btn user-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <div class="user-avatar-sm">JD</div>
+                        <span class="d-none d-lg-inline ms-2">Juan Dela Cruz</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#profile" data-page="profile">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="me-2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            My Profile
+                        </a></li>
+                        <li><a class="dropdown-item" href="#verification" data-page="verification">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="me-2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            Verification Status
+                        </a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#settings" data-page="settings">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="me-2">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6"></path>
+                            </svg>
+                            Settings
+                        </a></li>
+                        <li><a class="dropdown-item text-danger" href="#logout" id="headerLogoutBtn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="me-2">
+                                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                                <polyline points="16 17 21 12 16 7"></polyline>
+                                <line x1="21" y1="12" x2="9" y2="12"></line>
+                            </svg>
+                            Logout
+                        </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Header (Shows only on mobile) -->
+<header class="mobile-header d-md-none">
+    <div class="container-fluid">
+        <div class="row align-items-center py-3">
+            <div class="col-6">
+                <h3 class="mobile-header-title mb-0">LocalLoop PH</h3>
+            </div>
+            <div class="col-6 text-end">
+                <button class="btn btn-light btn-sm position-relative" id="mobileNotificationBtn" data-bs-toggle="offcanvas" data-bs-target="#notificationOffcanvas">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                    </svg>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 9px;">
+                        3
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Notification Offcanvas -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="notificationOffcanvas">
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Notifications</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body p-0">
+        <div class="notification-list">
+            <a href="#" class="notification-item">
+                <div class="notification-icon bg-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                </div>
+                <div class="notification-content">
+                    <p class="mb-1"><strong>New Announcement</strong></p>
+                    <small class="text-muted">Barangay assembly meeting on Oct 15</small>
+                    <div class="notification-time">2 minutes ago</div>
+                </div>
+            </a>
+            <a href="#" class="notification-item">
+                <div class="notification-icon bg-success">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 11 12 14 22 4"></polyline>
+                        <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                    </svg>
+                </div>
+                <div class="notification-content">
+                    <p class="mb-1"><strong>Request Approved</strong></p>
+                    <small class="text-muted">Your resource request has been approved</small>
+                    <div class="notification-time">1 hour ago</div>
+                </div>
+            </a>
+            <a href="#" class="notification-item">
+                <div class="notification-icon bg-danger">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                    </svg>
+                </div>
+                <div class="notification-content">
+                    <p class="mb-1"><strong>Emergency Alert</strong></p>
+                    <small class="text-muted">Fire reported in Zone 3, Block 2</small>
+                    <div class="notification-time">3 hours ago</div>
+                </div>
+            </a>
+        </div>
+        <div class="p-3">
+            <a href="#notifications" class="btn btn-primary w-100" data-bs-dismiss="offcanvas">View All Notifications</a>
+        </div>
+    </div>
+</div>
+
+<style>
+/* ==================== USER HEADER STYLES ==================== */
+.user-header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header-logo h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.header-logo small {
+    font-size: 12px;
+}
+
+.user-profile-btn {
+    border: 1px solid #e2e8f0;
+    background: white;
+    display: flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    transition: all 0.2s ease;
+}
+
+.user-profile-btn:hover {
+    border-color: #2563eb;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.15);
+}
+
+.user-avatar-sm {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Notification Dropdown */
+.notification-dropdown {
+    min-width: 320px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.notification-dropdown .dropdown-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f1f5f9;
+    white-space: normal;
+}
+
+.notification-dropdown .dropdown-item:hover {
+    background-color: #f8fafc;
+}
+
+/* ==================== MOBILE HEADER STYLES ==================== */
+.mobile-header {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-header-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+
+.mobile-header .btn-light {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+.mobile-header .btn-light:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Mobile Notification Offcanvas */
+.notification-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.notification-item {
+    display: flex;
+    padding: 16px;
+    border-bottom: 1px solid #e2e8f0;
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease;
+}
+
+.notification-item:hover {
+    background-color: #f8fafc;
+}
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    flex-shrink: 0;
+    color: white;
+}
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-content p {
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.notification-content small {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.notification-time {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+
+/* Quick Share Button */
+#quickResourceBtn {
+    transition: all 0.2s ease;
+}
+
+#quickResourceBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+}
+
+/* ==================== RESPONSIVE ADJUSTMENTS ==================== */
+@media (max-width: 991px) {
+    .user-profile-btn span {
+        display: none !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .mobile-header-title {
+        font-size: 16px;
+    }
+}
+</style>
+
+<script>
+// Header dropdown navigation
+document.querySelectorAll('.dropdown-item[data-page]').forEach(item => {
+    item.addEventListener('click', function(e) {
+        e.preventDefault();
+        const page = this.getAttribute('data-page');
+        if (typeof loadPage === 'function') {
+            loadPage(page);
+        }
+    });
+});
+
+// Header logout
+document.getElementById('headerLogoutBtn')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    if (typeof handleLogout === 'function') {
+        handleLogout();
+    }
+});
+
+// Mobile notification button (offcanvas already handled by Bootstrap)
+document.getElementById('mobileNotificationBtn')?.addEventListener('click', function() {
+    // Haptic feedback
+    if (navigator.vibrate) {
+        navigator.vibrate(10);
+    }
+});
+</script>
