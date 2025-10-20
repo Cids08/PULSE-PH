@@ -1,0 +1,742 @@
+/* ==================== NOTIFICATIONS MODULE STYLES ==================== */
+
+/* Main Container */
+.notifications-page {
+    padding-bottom: 90px;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 100%;
+    padding: 0;
+}
+
+.py-3 {
+    padding: 1rem !important;
+}
+
+/* ==================== NOTIFICATION SETTINGS CARD ==================== */
+
+.notification-settings-card {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    margin-bottom: 16px;
+}
+
+.settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 12px;
+}
+
+.settings-header h6 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0;
+}
+
+.settings-header .btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.settings-header .btn:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.quick-toggles {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.toggle-item {
+    padding: 8px 0;
+}
+
+.toggle-item .form-check {
+    margin-bottom: 0;
+}
+
+.toggle-item .form-check-input {
+    width: 44px;
+    height: 24px;
+    margin-top: 2px;
+    cursor: pointer;
+    background-color: #e5e7eb;
+    border-color: #d1d5db;
+}
+
+.toggle-item .form-check-input:checked {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.toggle-item .form-check-label {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-left: 12px;
+    cursor: pointer;
+}
+
+.toggle-item .form-check-label strong {
+    font-size: 14px;
+    color: #1a202c;
+    font-weight: 600;
+}
+
+.toggle-item .form-check-label small {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* ==================== FILTER TABS ==================== */
+
+.notification-tabs {
+    border-bottom: 2px solid #e5e7eb;
+    margin-bottom: 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.notification-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.notification-tabs .nav-link {
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    border: none;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.notification-tabs .nav-link:hover {
+    color: #1a202c;
+    background-color: transparent;
+}
+
+.notification-tabs .nav-link.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+    background-color: transparent;
+}
+
+.notification-tabs .badge {
+    padding: 2px 8px;
+    font-size: 11px;
+    background-color: #ef4444;
+    color: white;
+    border-radius: 12px;
+    margin-left: 6px;
+}
+
+
+/* ==================== MARK ACTIONS ==================== */
+
+.mark-actions {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    scrollbar-width: none;
+}
+
+.mark-actions::-webkit-scrollbar {
+    display: none;
+}
+
+.mark-actions .btn {
+    padding: 8px 12px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 6px;
+}
+
+.mark-actions .btn-outline-primary {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+
+.mark-actions .btn-outline-primary:hover {
+    background-color: #eff6ff;
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.mark-actions .btn-outline-secondary {
+    color: #6b7280;
+    border-color: #d1d5db;
+}
+
+.mark-actions .btn-outline-secondary:hover {
+    background-color: #f3f4f6;
+    border-color: #d1d5db;
+}
+
+/* ==================== NOTIFICATIONS LIST ==================== */
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    scrollbar-width: none;
+}
+
+.notifications-list::-webkit-scrollbar {
+    display: none;
+}
+
+.notification-item {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.notification-item.unread {
+    background-color: white;
+    border-left-color: #2563eb;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.notification-item:hover {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================== NOTIFICATION ICON ==================== */
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.notification-icon.bg-danger {
+    background-color: #ef4444;
+}
+
+.notification-icon.bg-primary {
+    background-color: #2563eb;
+}
+
+.notification-icon.bg-success {
+    background-color: #10b981;
+}
+
+.notification-icon.bg-warning {
+    background-color: #f59e0b;
+}
+
+.notification-icon.bg-info {
+    background-color: #06b6d4;
+}
+
+.notification-icon.bg-secondary {
+    background-color: #6b7280;
+}
+
+.notification-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* ==================== NOTIFICATION CONTENT ==================== */
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-content h6 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0 0 4px 0;
+}
+
+.notification-content p {
+    font-size: 13px;
+    color: #4b5563;
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.notification-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.notification-time {
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.notification-category {
+    display: inline-block;
+    padding: 2px 8px;
+    background-color: #f3f4f6;
+    color: #4b5563;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* ==================== NOTIFICATION ACTIONS ==================== */
+
+.notification-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-left: 8px;
+}
+
+.notification-actions .btn {
+    padding: 4px 6px;
+    min-width: auto;
+    border: none;
+    background: none;
+    color: #6b7280;
+    transition: all 0.2s ease;
+}
+
+.notification-actions .btn:hover {
+    color: #1a202c;
+    background-color: #f3f4f6;
+    border-radius: 6px;
+}
+
+.notification-actions .btn.btn-link {
+    text-decoration: none;
+}
+
+.notification-actions .btn.text-danger:hover {
+    color: #ef4444 !important;
+}
+
+.notification-actions .btn-primary {
+    padding: 6px 12px;
+    font-size: 12px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 6px;
+}
+
+.notification-actions .btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+/* ==================== TAB CONTENT ==================== */
+
+.tab-content {
+    padding: 0;
+}
+
+.tab-pane {
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ==================== EMPTY STATE ==================== */
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+    gap: 16px;
+}
+
+.empty-state svg {
+    width: 80px;
+    height: 80px;
+    color: #cbd5e1;
+}
+
+.empty-state p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #475569;
+    margin: 0;
+}
+
+.empty-state small {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* ==================== MODAL STYLES ==================== */
+
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+.modal-header {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 20px;
+}
+
+.modal-header .modal-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a202c;
+}
+
+.modal-header .btn-close {
+    width: 24px;
+    height: 24px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.settings-section {
+    padding-bottom: 16px;
+}
+
+.settings-section h6 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a202c;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.settings-section .form-check {
+    margin-bottom: 12px;
+}
+
+.settings-section .form-check-label {
+    font-size: 13px;
+    color: #4b5563;
+    margin-left: 8px;
+}
+
+.settings-section .form-control,
+.settings-section .form-label {
+    font-size: 13px;
+}
+
+.settings-section .form-control {
+    border-color: #d1d5db;
+}
+
+.settings-section .form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.modal-footer {
+    border-top: 1px solid #e5e7eb;
+    padding: 16px 20px;
+    gap: 8px;
+}
+
+.modal-footer .btn {
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+.modal-footer .btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.modal-footer .btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+/* ==================== TOAST NOTIFICATIONS ==================== */
+
+.toast-notification {
+    position: fixed;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-100px);
+    padding: 12px 24px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    max-width: 90%;
+}
+
+.toast-notification.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.toast-success {
+    background: #10b981;
+}
+
+.toast-info {
+    background: #3b82f6;
+}
+
+.toast-warning {
+    background: #f59e0b;
+}
+
+.toast-error {
+    background: #ef4444;
+}
+
+/* ==================== MOBILE RESPONSIVE ==================== */
+
+@media (max-width: 576px) {
+    .notifications-page {
+        padding-bottom: 80px;
+    }
+
+    .py-3 {
+        padding: 12px !important;
+    }
+
+    .notification-settings-card {
+        padding: 12px;
+        border-radius: 10px;
+    }
+
+    .settings-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .settings-header .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .notification-item {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .notification-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .notification-content h6 {
+        font-size: 13px;
+    }
+
+    .notification-content p {
+        font-size: 12px;
+    }
+
+    .notification-actions {
+        margin-left: 6px;
+        gap: 6px;
+    }
+
+    .notification-tabs {
+        margin-bottom: 12px;
+    }
+
+    .notification-tabs .nav-link {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .mark-actions {
+        gap: 6px;
+        margin-bottom: 12px;
+    }
+
+    .mark-actions .btn {
+        flex: 1;
+        justify-content: center;
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    .modal-body {
+        padding: 16px;
+    }
+
+    .modal-header {
+        padding: 16px;
+    }
+
+    .empty-state {
+        padding: 40px 20px;
+    }
+
+    .toast-notification {
+        top: 60px;
+        left: 12px;
+        right: 12px;
+        transform: translateY(-100px);
+    }
+
+    .toast-notification.show {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 400px) {
+    .notification-tabs .nav-link {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .notification-item {
+        padding: 10px;
+    }
+
+    .notification-content h6 {
+        font-size: 12px;
+    }
+
+    .notification-content p {
+        font-size: 11px;
+        -webkit-line-clamp: 1;
+    }
+
+    .mark-actions .btn svg {
+        display: none;
+    }
+
+    .settings-section h6 {
+        font-size: 12px;
+    }
+
+    .settings-section .form-check-label {
+        font-size: 12px;
+    }
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+
+.mb-3 {
+    margin-bottom: 1rem;
+}
+
+.mb-2 {
+    margin-bottom: 0.5rem;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.ms-1 {
+    margin-left: 0.25rem;
+}
+
+.gap-12 {
+    gap: 12px;
+}
+
+.small {
+    font-size: 0.875rem;
+}
+
+.text-muted {
+    color: #94a3b8;
+}
+
+/* ==================== ANIMATIONS ==================== */
+
+@keyframes slideOut {
+    to {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ==================== SCROLLBAR STYLES ==================== */
+
+.notifications-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.notifications-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.notifications-list::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* ==================== ACCESSIBILITY ==================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .notification-item,
+    .toast-notification,
+    .tab-pane {
+        transition: none;
+        animation: none;
+    }
+}

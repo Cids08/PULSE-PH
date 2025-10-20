@@ -1,0 +1,482 @@
+/* ==================== SECURITY & VERIFICATION MODULE ==================== */
+
+.security-verification-page {
+    padding-bottom: 90px;
+    background-color: #f5f7fa;
+    min-height: 100vh;
+}
+
+/* ==================== SUMMARY CARDS ==================== */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    flex-shrink: 0;
+}
+
+.card-blue .card-icon {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.card-green .card-icon {
+    background-color: #d1fae5;
+    color: #10b981;
+}
+
+.card-pending .card-icon {
+    background-color: #fef3c7;
+    color: #f59e0b;
+}
+
+.card-red .card-icon {
+    background-color: #fee2e2;
+    color: #ef4444;
+}
+
+.card-info {
+    flex: 1;
+}
+
+.card-title {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.card-count {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a202c;
+    margin: 0;
+}
+
+/* ==================== TABLE CONTAINER ==================== */
+
+.table-container {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.table-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0;
+}
+
+/* ==================== SECURITY SETTINGS ==================== */
+
+.security-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 24px;
+}
+
+.security-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: #f9fafb;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.security-item:hover {
+    background-color: #f3f4f6;
+}
+
+.security-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.security-info {
+    flex: 1;
+}
+
+.security-info h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0 0 4px 0;
+}
+
+.security-info p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0 0 8px 0;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.status-badge.status-inactive {
+    background-color: #f3f4f6;
+    color: #6b7280;
+}
+
+.status-badge.status-active {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+/* ==================== VERIFICATION STATUS ==================== */
+
+.verification-status {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 24px;
+}
+
+.verification-item {
+    display: flex;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.verification-item.verified {
+    background-color: #f0fdf4;
+    border-left-color: #10b981;
+}
+
+.verification-item.pending {
+    background-color: #fffbeb;
+    border-left-color: #f59e0b;
+}
+
+.verification-item.failed {
+    background-color: #fef2f2;
+    border-left-color: #ef4444;
+}
+
+.verification-check {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.verification-item.verified .verification-check {
+    background-color: #d1fae5;
+    color: #10b981;
+}
+
+.verification-item.pending .verification-check {
+    background-color: #fef3c7;
+    color: #f59e0b;
+}
+
+.verification-item.failed .verification-check {
+    background-color: #fee2e2;
+    color: #ef4444;
+}
+
+.verification-content {
+    flex: 1;
+}
+
+.verification-content h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0 0 4px 0;
+}
+
+.verification-content p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0 0 8px 0;
+}
+
+.verification-content small {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.verification-content .btn {
+    margin-top: 8px;
+}
+
+/* ==================== SAFETY TOOLS ==================== */
+
+.safety-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 24px;
+}
+
+.safety-tool-btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.safety-tool-btn:hover {
+    background-color: #f3f4f6;
+    border-color: #2563eb;
+}
+
+.tool-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.tool-icon.danger {
+    background-color: #ef4444;
+}
+
+.tool-info {
+    flex: 1;
+    text-align: left;
+}
+
+.tool-info h6 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a202c;
+    margin: 0 0 4px 0;
+}
+
+.tool-info p {
+    font-size: 13px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.safety-tool-btn i:last-child {
+    font-size: 18px;
+    color: #6b7280;
+}
+
+/* ==================== REPORTS LIST ==================== */
+
+.reports-list {
+    padding: 20px 24px;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.empty-message i {
+    font-size: 48px;
+    color: #d1d5db;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.empty-message p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #4b5563;
+    margin-bottom: 8px;
+}
+
+.empty-message small {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+/* ==================== BUTTON STYLES ==================== */
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.btn-success {
+    background-color: #10b981;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #059669;
+}
+
+.btn-outline-primary {
+    background-color: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.btn-outline-primary:hover {
+    background-color: #eff6ff;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+/* ==================== RESPONSIVE ==================== */
+
+@media (max-width: 768px) {
+    .summary-cards {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+        margin-bottom: 20px;
+    }
+
+    .card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .card-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .card-count {
+        font-size: 24px;
+    }
+
+    .security-item,
+    .safety-tool-btn,
+    .verification-item {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 576px) {
+    .security-verification-page {
+        padding-bottom: 100px;
+    }
+
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card-title {
+        font-size: 12px;
+    }
+
+    .card-count {
+        font-size: 20px;
+    }
+
+    .table-header {
+        padding: 16px;
+    }
+
+    .table-header h3 {
+        font-size: 16px;
+    }
+
+    .security-item,
+    .safety-tool-btn {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .security-info h6,
+    .tool-info h6 {
+        font-size: 14px;
+    }
+
+    .security-info p,
+    .tool-info p {
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+}

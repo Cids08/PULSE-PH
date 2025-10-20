@@ -1,0 +1,612 @@
+/* ==================== EMERGENCY ALERT MODULE STYLES ==================== */
+
+/* Main Container */
+.alert-page {
+    padding-bottom: 90px;
+    background-color: #fef2f2;
+    min-height: 100vh;
+}
+
+/* Emergency Banner */
+.emergency-banner {
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3);
+}
+
+.emergency-banner svg {
+    flex-shrink: 0;
+}
+
+.emergency-banner h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.emergency-banner p {
+    font-size: 13px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* Emergency Contacts */
+.emergency-contacts {
+    margin-bottom: 24px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.contact-card {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card:active {
+    transform: scale(0.98);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.contact-number {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+/* Alert Form Card */
+.alert-form-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 80px; /* Extra space for submit button */
+}
+
+/* Report Type Tabs */
+.report-type-tabs {
+    display: flex;
+    gap: 8px;
+    background: #f1f5f9;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+.report-tab {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.report-tab:hover {
+    background: white;
+}
+
+.report-tab.active {
+    background: white;
+    color: #dc2626;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.report-tab svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Emergency Type Grid */
+.emergency-type-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.emergency-type-btn {
+    padding: 16px 8px;
+    border: 2px solid #e2e8f0;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.emergency-type-btn svg {
+    color: #64748b;
+}
+
+.emergency-type-btn span {
+    font-size: 12px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.emergency-type-btn:hover {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+.emergency-type-btn.active {
+    border-color: #dc2626;
+    background-color: #dc2626;
+    color: white;
+}
+
+.emergency-type-btn.active svg {
+    color: white;
+}
+
+.emergency-type-btn.active span {
+    color: white;
+}
+
+/* Form Elements */
+.alert-page .form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.alert-page .form-control {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.alert-page .form-control:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.alert-page textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Location Input */
+.location-input {
+    display: flex;
+    gap: 8px;
+}
+
+.location-input .form-control {
+    flex: 1;
+}
+
+.location-input .btn {
+    white-space: nowrap;
+}
+
+/* Media Upload Area */
+.media-upload-area {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 32px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #f8fafc;
+}
+
+.media-upload-area:hover {
+    border-color: #dc2626;
+    background: #fef2f2;
+}
+
+.media-upload-area svg {
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.media-upload-area p {
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 4px;
+}
+
+.media-upload-area small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Media Preview */
+.media-preview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.media-preview-item {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+.media-preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    background: #1e293b;
+    color: white;
+}
+
+.video-placeholder svg {
+    margin-bottom: 8px;
+}
+
+.video-placeholder span {
+    font-size: 10px;
+    text-align: center;
+    word-break: break-all;
+}
+
+.remove-media {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.9);
+    color: white;
+    border: none;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.remove-media:hover {
+    background: #dc2626;
+}
+
+/* Form Switch */
+.form-check-input:checked {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+.form-check-input:focus {
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* Submit Button */
+.submit-button-wrapper {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.submit-alert-btn {
+    padding: 16px 24px !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    border-radius: 12px !important;
+    background: linear-gradient(135deg, #dc2626, #991b1b) !important;
+    border: none !important;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.3) !important;
+    transition: all 0.2s ease !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: white !important;
+    width: 100% !important;
+}
+
+.submit-alert-btn.btn-warning {
+    background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3) !important;
+}
+
+.submit-alert-btn svg {
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.submit-alert-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(220, 38, 38, 0.4) !important;
+}
+
+.submit-alert-btn.btn-warning:hover {
+    box-shadow: 0 6px 16px rgba(245, 158, 11, 0.4) !important;
+    background: linear-gradient(135deg, #d97706, #b45309) !important;
+}
+
+.submit-alert-btn:active {
+    transform: translateY(0) !important;
+}
+
+.submit-alert-btn:disabled {
+    opacity: 0.7 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+/* Alert History */
+.alert-history {
+    margin-top: 32px;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-item {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.history-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.history-content {
+    flex: 1;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.history-header h6 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.history-desc {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.history-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+.history-meta span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.history-item .btn {
+    align-self: center;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 576px) {
+    .alert-page {
+        padding-bottom: 100px;
+    }
+    
+    .emergency-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 16px;
+    }
+    
+    .emergency-banner h4 {
+        font-size: 16px;
+    }
+    
+    .emergency-banner p {
+        font-size: 12px;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .contact-card {
+        padding: 14px;
+    }
+    
+    .contact-icon {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .emergency-type-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .emergency-type-btn {
+        padding: 14px 8px;
+    }
+    
+    .emergency-type-btn span {
+        font-size: 11px;
+    }
+    
+    .alert-form-card {
+        padding: 16px;
+    }
+    
+    .location-input {
+        flex-direction: column;
+    }
+    
+    .media-preview {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .history-item {
+        flex-wrap: wrap;
+    }
+    
+    .history-item .btn {
+        width: 100%;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .emergency-type-grid {
+        gap: 8px;
+    }
+    
+    .emergency-type-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.emergency-banner {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.alert-form-card,
+.history-item {
+    animation: slideUp 0.3s ease-out;
+}
+
+/* ==================== UTILITIES ==================== */
+.bg-danger {
+    background-color: #dc2626 !important;
+}
+
+.bg-warning {
+    background-color: #f59e0b !important;
+}
+
+.bg-info {
+    background-color: #3b82f6 !important;
+}
+
+.bg-primary {
+    background-color: #2563eb !important;
+}
+
+.text-success {
+    color: #10b981 !important;
+}

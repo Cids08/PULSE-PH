@@ -1,0 +1,457 @@
+/* ==================== PROFILE PAGE STYLES ==================== */
+
+/* Main Profile Container */
+.profile-page {
+    padding-bottom: 80px; /* Space for mobile bottom nav */
+}
+
+/* Profile Header Card */
+.profile-header-card {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.profile-header-card .card-body {
+    padding: 24px;
+}
+
+/* Profile Avatar */
+.profile-avatar-large {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.profile-avatar-large img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Change Photo Button */
+.btn-change-photo {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-change-photo:hover {
+    transform: scale(1.1);
+}
+
+/* Display Name */
+.profile-header-card h4 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Verification Badge */
+.verification-badge {
+    margin-top: 12px;
+}
+
+.verification-badge .badge {
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Quick Stats Cards */
+.profile-page .card {
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.profile-page .row.g-2 .card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-page .row.g-2 .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profile-page .row.g-2 h5 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.profile-page .row.g-2 small {
+    font-size: 11px;
+    font-weight: 500;
+}
+
+/* Profile Tabs */
+.profile-tabs {
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.profile-tabs .nav-link {
+    color: #64748b;
+    border: none;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+}
+
+.profile-tabs .nav-link:hover {
+    color: #2563eb;
+    background-color: #f8fafc;
+}
+
+.profile-tabs .nav-link.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+.profile-tabs .nav-link svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Tab Content Cards */
+.tab-content .card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tab-content .card-header {
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 16px 20px;
+}
+
+.tab-content .card-header h6 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.tab-content .card-body {
+    padding: 20px;
+}
+
+/* Form Styles */
+.profile-page .form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.profile-page .form-control,
+.profile-page .form-select {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-page .form-control:focus,
+.profile-page .form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.profile-page .form-control:disabled,
+.profile-page .form-select:disabled {
+    background-color: #f8fafc;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+/* Information Rows */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-row .label {
+    color: #64748b;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.info-row .value {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 14px;
+}
+
+/* Verification Status */
+.verification-status .alert {
+    border-radius: 10px;
+    padding: 16px;
+    border: none;
+}
+
+.verification-status .alert svg {
+    flex-shrink: 0;
+}
+
+.verification-status .alert strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+/* Verification Details */
+.verification-details {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+/* Document List */
+.document-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.document-item:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+}
+
+.document-item svg {
+    color: #2563eb;
+    flex-shrink: 0;
+}
+
+.document-info {
+    flex: 1;
+}
+
+.document-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #1e293b;
+    margin-bottom: 2px;
+}
+
+.document-info small {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.document-item .badge {
+    flex-shrink: 0;
+}
+
+/* Emergency Info Alerts */
+.profile-page .alert-info {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+    border-radius: 10px;
+    display: flex;
+    align-items: start;
+}
+
+.profile-page .alert-info svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+/* Section Headings */
+.profile-page h6 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 16px;
+}
+
+/* Button Groups */
+#saveButtonGroup,
+#saveEmergencyGroup {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Buttons */
+.profile-page .btn-outline-primary {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.profile-page .btn-outline-primary:hover {
+    background-color: #2563eb;
+    color: white;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+}
+
+.profile-page .btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    font-weight: 600;
+    padding: 10px 24px;
+}
+
+.profile-page .btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.profile-page .btn-secondary {
+    background-color: #64748b;
+    border-color: #64748b;
+    font-weight: 600;
+    padding: 10px 24px;
+}
+
+/* Status Badges */
+.status-badge.status-verified {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 768px) {
+    .profile-header-card h4 {
+        font-size: 20px;
+    }
+    
+    .profile-avatar-large {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .btn-change-photo {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .btn-change-photo svg {
+        width: 14px;
+        height: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    .profile-page {
+        padding-bottom: 90px;
+    }
+    
+    .profile-tabs .nav-link {
+        padding: 10px 12px;
+        font-size: 13px;
+        gap: 4px;
+    }
+    
+    .profile-tabs .nav-link svg {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .profile-page .row.g-2 h5 {
+        font-size: 20px;
+    }
+    
+    .profile-page .row.g-2 small {
+        font-size: 10px;
+    }
+    
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 12px 0;
+    }
+    
+    .document-item {
+        flex-wrap: wrap;
+    }
+    
+    .tab-content .card-body {
+        padding: 16px;
+    }
+    
+    #saveButtonGroup,
+    #saveEmergencyGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    #saveButtonGroup .btn,
+    #saveEmergencyGroup .btn {
+        width: 100%;
+    }
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tab-pane.active {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* ==================== PRINT STYLES ==================== */
+@media print {
+    .profile-page .btn,
+    .mobile-bottom-nav,
+    .user-sidebar {
+        display: none !important;
+    }
+}

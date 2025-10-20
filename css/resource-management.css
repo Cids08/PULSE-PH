@@ -1,0 +1,290 @@
+/* ===== Resource Management Specific Styles ===== */
+
+/* Warning Status Badge */
+.badge-warning {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Edit Button */
+.edit-btn {
+    color: #3b82f6;
+}
+
+.edit-btn:hover {
+    background-color: #dbeafe;
+}
+
+/* Delete Button */
+.delete-btn {
+    color: #ef4444;
+}
+
+.delete-btn:hover {
+    background-color: #fee2e2;
+}
+
+/* Monitor Button */
+.monitor-btn {
+    color: #8b5cf6;
+}
+
+.monitor-btn:hover {
+    background-color: #ede9fe;
+}
+
+/* Stats Button */
+.stats-btn {
+    color: #10b981;
+}
+
+.stats-btn:hover {
+    background-color: #d1fae5;
+}
+
+/* Post Image Container */
+.post-image-container {
+    width: 100%;
+    height: 200px;
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+.post-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-image-placeholder {
+    font-size: 48px;
+    color: #d1d5db;
+}
+
+/* Exchange Timeline */
+.exchange-timeline {
+    position: relative;
+    padding-left: 30px;
+    margin-top: 20px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -22px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #3b82f6;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    left: -17px;
+    top: 20px;
+    width: 2px;
+    height: calc(100% - 8px);
+    background-color: #e5e7eb;
+}
+
+.timeline-item:last-child::after {
+    display: none;
+}
+
+.timeline-date {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.timeline-content {
+    font-size: 14px;
+    color: #111827;
+}
+
+/* Stats Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.stat-item {
+    background-color: #f9fafb;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 4px;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Info Row */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.info-value {
+    font-size: 14px;
+    color: #111827;
+}
+
+/* User Info Display */
+.user-info-display {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background-color: #f9fafb;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.user-avatar-small {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #3b82f6;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.user-details-display {
+    flex: 1;
+}
+
+.user-name-display {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.user-email-display {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Flag Reasons */
+.flag-reasons {
+    background-color: #fef3c7;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.flag-reasons strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #78350f;
+    font-size: 14px;
+}
+
+.flag-reasons ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #92400e;
+    font-size: 13px;
+}
+
+.flag-reasons li {
+    margin-bottom: 4px;
+}
+
+/* Category Tags */
+.category-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    background-color: #dbeafe;
+    color: #1e40af;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Post Description */
+.post-description {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.6;
+    padding: 12px 0;
+}
+
+/* Action Buttons in Modal */
+.modal-action-group {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+/* Success Box */
+.success-box {
+    background-color: #d1fae5;
+    border-left: 4px solid #10b981;
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.success-box p {
+    margin: 0;
+    font-size: 14px;
+    color: #065f46;
+}
+
+.success-box strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #064e3b;
+}
